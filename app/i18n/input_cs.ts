@@ -96,8 +96,8 @@
     </message>
     <message>
         <location filename="../androidutils.cpp" line="263"/>
-        <source>Mergin Maps needs a storage permission in order to load pictures from gallery</source>
-        <translation>Aby bylo možné načíst obrázky z galerie, potřebuje Mergin Maps oprávnění k ukládání</translation>
+        <source>Open Collecte needs a storage permission in order to load pictures from gallery</source>
+        <translation>Aby bylo možné načíst obrázky z galerie, potřebuje Open Collecte oprávnění k ukládání</translation>
     </message>
     <message>
         <location filename="../androidutils.cpp" line="281"/>
@@ -280,18 +280,18 @@ Nemůže být přidáno do projektu.</translation>
     <name>InputProjUtils</name>
     <message>
         <location filename="../inputprojutils.cpp" line="77"/>
-        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>Chybí požadovaná mřížka pro posun datového bodu PROJ: %1. Pro nově stažený projekt restartujte Mergin Maps.</translation>
+        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart Open Collecte.</source>
+        <translation>Chybí požadovaná mřížka pro posun datového bodu PROJ: %1. Pro nově stažený projekt restartujte Open Collecte.</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="98"/>
-        <source>Error creating custom PROJ operation. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>Chyba při vytváření vlastní operace PROJ. Pro nově stažený projekt restartujte Mergin Maps.</translation>
+        <source>Error creating custom PROJ operation. For newly downloaded project please restart Open Collecte.</source>
+        <translation>Chyba při vytváření vlastní operace PROJ. Pro nově stažený projekt restartujte Open Collecte.</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="108"/>
-        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>Chybí požadované posuny vztažné mřížky PROJ: %1. Pro nově stažený projekt restartujte Mergin Maps.</translation>
+        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart Open Collecte.</source>
+        <translation>Chybí požadované posuny vztažné mřížky PROJ: %1. Pro nově stažený projekt restartujte Open Collecte.</translation>
     </message>
 </context>
 <context>
@@ -2917,8 +2917,8 @@ only allows up to %1 downloaded projects.</source>
     </message>
     <message>
         <location filename="../../core/merginapi.cpp" line="4438"/>
-        <source>You can now close this page and return to Mergin Maps</source>
-        <translation>Nyní můžete tuto stránku zavřít a vrátit se na Mergin Maps</translation>
+        <source>You can now close this page and return to Open Collecte</source>
+        <translation>Nyní můžete tuto stránku zavřít a vrátit se na Open Collecte</translation>
     </message>
     <message>
         <location filename="../../core/merginapi.cpp" line="4464"/>

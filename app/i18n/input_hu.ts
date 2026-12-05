@@ -96,8 +96,8 @@
     </message>
     <message>
         <location filename="../androidutils.cpp" line="229"/>
-        <source>Mergin Maps needs a storage permission in order to load pictures from gallery</source>
-        <translation>A Mergin Maps alkalmazásnak tárhely engedélyre van szüksége, hogy be tudja tölteni a képeket a galériából</translation>
+        <source>Open Collecte needs a storage permission in order to load pictures from gallery</source>
+        <translation>A Open Collecte alkalmazásnak tárhely engedélyre van szüksége, hogy be tudja tölteni a képeket a galériából</translation>
     </message>
     <message>
         <location filename="../androidutils.cpp" line="247"/>
@@ -295,18 +295,18 @@ Nem lesz hozzáadva a projekthez.</translation>
     <name>InputProjUtils</name>
     <message>
         <location filename="../inputprojutils.cpp" line="77"/>
-        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart Mergin Maps.</source>
+        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart Open Collecte.</source>
         <translation>Hiányzik a szükséges PROJ nullaponteltolási rács: %1. Újonnan letöltött projekt esetén, kérjük, indítsa újra az MerginMaps alkalmazást.</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="98"/>
-        <source>Error creating custom PROJ operation. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>Hiba az egyéni PROJ művelet létrehozásakor. Újonnan letöltött projekt esetén, kérjük indítsa újra a Mergin Maps alkalmazást.</translation>
+        <source>Error creating custom PROJ operation. For newly downloaded project please restart Open Collecte.</source>
+        <translation>Hiba az egyéni PROJ művelet létrehozásakor. Újonnan letöltött projekt esetén, kérjük indítsa újra a Open Collecte alkalmazást.</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="108"/>
-        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>Hiányzik a szükséges PROJ nullaponteltolási rács: %1. Újonnan letöltött projekt esetén, kérjük, indítsa újra az Mergin Maps alkalmazást.</translation>
+        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart Open Collecte.</source>
+        <translation>Hiányzik a szükséges PROJ nullaponteltolási rács: %1. Újonnan letöltött projekt esetén, kérjük, indítsa újra az Open Collecte alkalmazást.</translation>
     </message>
 </context>
 <context>
@@ -3311,8 +3311,8 @@ legfeljebb %1 letöltött projektet engedélyez.</translation>
     </message>
     <message>
         <location filename="../../core/merginapi.cpp" line="4438"/>
-        <source>You can now close this page and return to Mergin Maps</source>
-        <translation>Most már bezárhatja ezt az oldalt, és visszatérhet a Mergin Maps alkalmazáshoz</translation>
+        <source>You can now close this page and return to Open Collecte</source>
+        <translation>Most már bezárhatja ezt az oldalt, és visszatérhet a Open Collecte alkalmazáshoz</translation>
     </message>
     <message>
         <location filename="../../core/merginapi.cpp" line="4464"/>

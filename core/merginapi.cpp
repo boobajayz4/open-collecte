@@ -4456,7 +4456,7 @@ void MerginApi::startSsoFlow( const QString &clientId )
     mOauth2ReplyHandler = new QOAuthUriSchemeReplyHandler( CALLBACK_URL, &mOauth2Flow );
 #else
     mOauth2ReplyHandler = new QOAuthHttpServerReplyHandler( OAUTH2_LISTEN_ADDRESS, OAUTH2_LISTEN_PORT, &mOauth2Flow );
-    const QString msg = tr( "You can now close this page and return to Mergin Maps" );
+    const QString msg = tr( "You can now close this page and return to Open Collecte" );
     mOauth2ReplyHandler->setCallbackText( msg );
 #endif
 

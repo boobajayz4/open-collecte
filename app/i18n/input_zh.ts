@@ -96,8 +96,8 @@
     </message>
     <message>
         <location filename="../androidutils.cpp" line="267"/>
-        <source>Mergin Maps needs a storage permission in order to load pictures from gallery</source>
-        <translation>Mergin Maps 需要存储权限才能从图库加载图片</translation>
+        <source>Open Collecte needs a storage permission in order to load pictures from gallery</source>
+        <translation>Open Collecte 需要存储权限才能从图库加载图片</translation>
     </message>
     <message>
         <location filename="../androidutils.cpp" line="285"/>
@@ -183,18 +183,18 @@ Won&apos;t be added to the project.</source>
     <name>InputProjUtils</name>
     <message>
         <location filename="../inputprojutils.cpp" line="77"/>
-        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>缺少必需的 PROJ 基准面转换网格：%1。对于新下载的项目，请重新启动 Mergin Maps。</translation>
+        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart Open Collecte.</source>
+        <translation>缺少必需的 PROJ 基准面转换网格：%1。对于新下载的项目，请重新启动 Open Collecte。</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="98"/>
-        <source>Error creating custom PROJ operation. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>创建自定义 PROJ 操作时出错。对于新下载的项目，请重新启动 Mergin Maps。</translation>
+        <source>Error creating custom PROJ operation. For newly downloaded project please restart Open Collecte.</source>
+        <translation>创建自定义 PROJ 操作时出错。对于新下载的项目，请重新启动 Open Collecte。</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="108"/>
-        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>缺少必需的 PROJ 基准面转换网格：%1。对于新下载的项目，请重新启动 Mergin Maps。</translation>
+        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart Open Collecte.</source>
+        <translation>缺少必需的 PROJ 基准面转换网格：%1。对于新下载的项目，请重新启动 Open Collecte。</translation>
     </message>
 </context>
 <context>
@@ -353,8 +353,8 @@ Won&apos;t be added to the project.</source>
     <name>MMAboutPage</name>
     <message>
         <location filename="../qml/settings/MMAboutPage.qml" line="21"/>
-        <source>About Mergin Maps</source>
-        <translation>关于 Mergin Maps</translation>
+        <source>About Open Collecte</source>
+        <translation>关于 Open Collecte</translation>
     </message>
     <message>
         <location filename="../qml/settings/MMAboutPage.qml" line="70"/>
@@ -389,8 +389,8 @@ Won&apos;t be added to the project.</source>
     </message>
     <message>
         <location filename="../qml/account/MMAcceptInvitationPage.qml" line="62"/>
-        <source>It is better to work together, join the workspace and explore Mergin Maps!</source>
-        <translation>一起工作更好，加入工作空间并探索 Mergin Maps！</translation>
+        <source>It is better to work together, join the workspace and explore Open Collecte!</source>
+        <translation>一起工作更好，加入工作空间并探索 Open Collecte！</translation>
     </message>
     <message>
         <location filename="../qml/account/MMAcceptInvitationPage.qml" line="95"/>
@@ -422,8 +422,8 @@ Won&apos;t be added to the project.</source>
     </message>
     <message>
         <location filename="../qml/account/MMAccountController.qml" line="138"/>
-        <source>I accept the Mergin Maps %1Terms and Conditions%3 and %2Privacy Policy%3</source>
-        <translation>我接受 Mergin Maps %1条款和条件%3 和 %2隐私政策%3</translation>
+        <source>I accept the Open Collecte %1Terms and Conditions%3 and %2Privacy Policy%3</source>
+        <translation>我接受 Open Collecte %1条款和条件%3 和 %2隐私政策%3</translation>
     </message>
 </context>
 <context>
@@ -583,8 +583,8 @@ Won&apos;t be added to the project.</source>
     </message>
     <message>
         <location filename="../qml/dialogs/MMCloseAccountDialog.qml" line="40"/>
-        <source>This action will delete your Mergin Maps account. If you are a workspace owner, you need to transfer the ownership to somebody else or close the workspace.</source>
-        <translation>此操作将删除您的 Mergin Maps 帐户。如果您是工作空间所有者，则需要将所有权转让给其他人或关闭工作空间。</translation>
+        <source>This action will delete your Open Collecte account. If you are a workspace owner, you need to transfer the ownership to somebody else or close the workspace.</source>
+        <translation>此操作将删除您的 Open Collecte 帐户。如果您是工作空间所有者，则需要将所有权转让给其他人或关闭工作空间。</translation>
     </message>
     <message>
         <location filename="../qml/dialogs/MMCloseAccountDialog.qml" line="61"/>
@@ -659,8 +659,8 @@ Won&apos;t be added to the project.</source>
     </message>
     <message>
         <location filename="../qml/account/MMCreateWorkspacePage.qml" line="111"/>
-        <source>Tip from Mergin Maps</source>
-        <translation>来自 Mergin Maps的提示</translation>
+        <source>Tip from Open Collecte</source>
+        <translation>来自 Open Collecte的提示</translation>
     </message>
     <message>
         <location filename="../qml/account/MMCreateWorkspacePage.qml" line="112"/>
@@ -1427,8 +1427,8 @@ Won&apos;t be added to the project.</source>
     </message>
     <message>
         <location filename="../qml/dialogs/MMMissingAuthDialog.qml" line="21"/>
-        <source>You need to be signed in to your Mergin Maps account in order to synchronise the project.</source>
-        <translation>您需要登录 Mergin Maps 帐户才能同步项目。</translation>
+        <source>You need to be signed in to your Open Collecte account in order to synchronise the project.</source>
+        <translation>您需要登录 Open Collecte 帐户才能同步项目。</translation>
     </message>
     <message>
         <location filename="../qml/dialogs/MMMissingAuthDialog.qml" line="22"/>
@@ -1524,8 +1524,8 @@ Won&apos;t be added to the project.</source>
     </message>
     <message>
         <location filename="../qml/gps/MMPositionProviderPage.qml" line="147"/>
-        <source>This function is not available on iOS. Your hardware vendor may provide a custom app that connects to the receiver and sets position. Mergin Maps will still think it is the internal GPS of your phone/tablet.</source>
-        <translation>此功能在 iOS 上不可用。您的硬件供应商可能会提供连接到接收器并设置位置的应用程序，Mergin Maps 将会认为它是您手机/平板电脑的内部 GPS。</translation>
+        <source>This function is not available on iOS. Your hardware vendor may provide a custom app that connects to the receiver and sets position. Open Collecte will still think it is the internal GPS of your phone/tablet.</source>
+        <translation>此功能在 iOS 上不可用。您的硬件供应商可能会提供连接到接收器并设置位置的应用程序，Open Collecte 将会认为它是您手机/平板电脑的内部 GPS。</translation>
     </message>
     <message>
         <location filename="../qml/gps/MMPositionProviderPage.qml" line="172"/>
@@ -1547,8 +1547,8 @@ Won&apos;t be added to the project.</source>
     </message>
     <message>
         <location filename="../qml/dialogs/MMPositionTrackingDialog.qml" line="25"/>
-        <source>Mergin Maps can track your position on this project.</source>
-        <translation>Mergin Maps 在此项目中可以跟踪您的位置。</translation>
+        <source>Open Collecte can track your position on this project.</source>
+        <translation>Open Collecte 在此项目中可以跟踪您的位置。</translation>
     </message>
     <message>
         <location filename="../qml/dialogs/MMPositionTrackingDialog.qml" line="25"/>
@@ -1695,8 +1695,8 @@ Won&apos;t be added to the project.</source>
     </message>
     <message>
         <location filename="../qml/project/MMProjectHomeTab.qml" line="64"/>
-        <source>Click here to visit Mergin Maps dashboard</source>
-        <translation>单击此处访问 Mergin Maps 地图仪表板</translation>
+        <source>Click here to visit Open Collecte dashboard</source>
+        <translation>单击此处访问 Open Collecte 地图仪表板</translation>
     </message>
     <message>
         <location filename="../qml/project/MMProjectHomeTab.qml" line="84"/>
@@ -1769,8 +1769,8 @@ Won&apos;t be added to the project.</source>
     </message>
     <message>
         <location filename="../qml/project/MMProjectList.qml" line="237"/>
-        <source>Get started with Mergin Maps</source>
-        <translation>开始使用 Mergin Maps</translation>
+        <source>Get started with Open Collecte</source>
+        <translation>开始使用 Open Collecte</translation>
     </message>
     <message>
         <location filename="../qml/project/MMProjectList.qml" line="238"/>
@@ -2398,8 +2398,8 @@ Won&apos;t be added to the project.</source>
     </message>
     <message>
         <location filename="../qml/dialogs/MMWelcomeToNewDesignDialog.qml" line="21"/>
-        <source>We&apos;ve been busy making Mergin Maps even better! This update brings a fresh look and improved navigation, making it faster to find what you need. Take a look around!</source>
-        <translation>我们一直致力于让 Mergin Maps 变得更好！此更新带来了全新的外观和改进的导航，可以更快地找到您需要的内容，快去体验吧！</translation>
+        <source>We&apos;ve been busy making Open Collecte even better! This update brings a fresh look and improved navigation, making it faster to find what you need. Take a look around!</source>
+        <translation>我们一直致力于让 Open Collecte 变得更好！此更新带来了全新的外观和改进的导航，可以更快地找到您需要的内容，快去体验吧！</translation>
     </message>
     <message>
         <location filename="../qml/dialogs/MMWelcomeToNewDesignDialog.qml" line="22"/>

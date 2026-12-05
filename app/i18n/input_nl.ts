@@ -96,8 +96,8 @@
     </message>
     <message>
         <location filename="../androidutils.cpp" line="267"/>
-        <source>Mergin Maps needs a storage permission in order to load pictures from gallery</source>
-        <translation>Mergin Maps heeft toegang nodig tot foto galerij voor het kunnen laden van foto&apos;s</translation>
+        <source>Open Collecte needs a storage permission in order to load pictures from gallery</source>
+        <translation>Open Collecte heeft toegang nodig tot foto galerij voor het kunnen laden van foto&apos;s</translation>
     </message>
     <message>
         <location filename="../androidutils.cpp" line="285"/>
@@ -191,18 +191,18 @@ Wordt niet toegevoegd aan het project.</translation>
     <name>InputProjUtils</name>
     <message>
         <location filename="../inputprojutils.cpp" line="77"/>
-        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>De benodigde PROJ datum shift grid ontbreekt: %1. Voor nieuw gedownload project, herstart Mergin Maps.</translation>
+        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart Open Collecte.</source>
+        <translation>De benodigde PROJ datum shift grid ontbreekt: %1. Voor nieuw gedownload project, herstart Open Collecte.</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="98"/>
-        <source>Error creating custom PROJ operation. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>Fout bij aanmaken van Custom PROJ. Voor nieuw gedownload project, herstart Mergin Maps. </translation>
+        <source>Error creating custom PROJ operation. For newly downloaded project please restart Open Collecte.</source>
+        <translation>Fout bij aanmaken van Custom PROJ. Voor nieuw gedownload project, herstart Open Collecte. </translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="108"/>
-        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>De benodigde PROJ datum shift grid ontbreekt: %1. Voor nieuw gedownload project, herstart Mergin Maps.</translation>
+        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart Open Collecte.</source>
+        <translation>De benodigde PROJ datum shift grid ontbreekt: %1. Voor nieuw gedownload project, herstart Open Collecte.</translation>
     </message>
 </context>
 <context>

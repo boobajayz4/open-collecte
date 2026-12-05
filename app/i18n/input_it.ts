@@ -96,8 +96,8 @@
     </message>
     <message>
         <location filename="../androidutils.cpp" line="229"/>
-        <source>Mergin Maps needs a storage permission in order to load pictures from gallery</source>
-        <translation>Mergin Maps necessita dell&apos;autorizzazione all&apos;archiviazione per caricare le immagini dalla galleria</translation>
+        <source>Open Collecte needs a storage permission in order to load pictures from gallery</source>
+        <translation>Open Collecte necessita dell&apos;autorizzazione all&apos;archiviazione per caricare le immagini dalla galleria</translation>
     </message>
     <message>
         <location filename="../androidutils.cpp" line="247"/>
@@ -295,18 +295,18 @@ Non verrà aggiunto al progetto.</translation>
     <name>InputProjUtils</name>
     <message>
         <location filename="../inputprojutils.cpp" line="77"/>
-        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>Il PROJ datum shift grid manca:% 1. Per il progetto appena scaricato, riavviare Mergin Maps.</translation>
+        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart Open Collecte.</source>
+        <translation>Il PROJ datum shift grid manca:% 1. Per il progetto appena scaricato, riavviare Open Collecte.</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="98"/>
-        <source>Error creating custom PROJ operation. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>Errore durante la creazione di un&apos;operazione PROJ personalizzata. Per un progetto appena scaricato si prega di riavviare Mergin Maps.</translation>
+        <source>Error creating custom PROJ operation. For newly downloaded project please restart Open Collecte.</source>
+        <translation>Errore durante la creazione di un&apos;operazione PROJ personalizzata. Per un progetto appena scaricato si prega di riavviare Open Collecte.</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="108"/>
-        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>Il PROJ datum shift grid manca:% 1. Per il progetto appena scaricato, riavviare Mergin Maps.</translation>
+        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart Open Collecte.</source>
+        <translation>Il PROJ datum shift grid manca:% 1. Per il progetto appena scaricato, riavviare Open Collecte.</translation>
     </message>
 </context>
 <context>
@@ -3250,7 +3250,7 @@ consente solo fino a %1 progetti scaricati.</translation>
     <message>
         <location filename="../../core/merginapi.cpp" line="1060"/>
         <source>Marketing source cannot be empty</source>
-        <translation>La fonte dell&apos;informazione su Mergin Maps non può essere vuota</translation>
+        <translation>La fonte dell&apos;informazione su Open Collecte non può essere vuota</translation>
     </message>
     <message>
         <location filename="../../core/merginapi.cpp" line="1068"/>
@@ -3311,8 +3311,8 @@ consente solo fino a %1 progetti scaricati.</translation>
     </message>
     <message>
         <location filename="../../core/merginapi.cpp" line="4438"/>
-        <source>You can now close this page and return to Mergin Maps</source>
-        <translation>Ora puoi chiudere questa pagina e tornare a Mergin Maps.</translation>
+        <source>You can now close this page and return to Open Collecte</source>
+        <translation>Ora puoi chiudere questa pagina e tornare a Open Collecte.</translation>
     </message>
     <message>
         <location filename="../../core/merginapi.cpp" line="4464"/>

@@ -96,7 +96,7 @@
     </message>
     <message>
         <location filename="../androidutils.cpp" line="267"/>
-        <source>Mergin Maps needs a storage permission in order to load pictures from gallery</source>
+        <source>Open Collecte needs a storage permission in order to load pictures from gallery</source>
         <translation>يحتاج التطبيق الى السماح باستخدام سعة التخزين لتحميل الصور من المعرض</translation>
     </message>
     <message>
@@ -182,19 +182,19 @@ Won&apos;t be added to the project.</source>
     <name>InputProjUtils</name>
     <message>
         <location filename="../inputprojutils.cpp" line="77"/>
-        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart Mergin Maps.</source>
+        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart Open Collecte.</source>
         <translation>شبكة إزاحة مسند PROJ المطلوبة مفقودة: %1. النسبة للمشروع الذي تم تنزيله حديثا ، يرجى إعادة تشغيل خرائط Mergin.
 
 </translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="98"/>
-        <source>Error creating custom PROJ operation. For newly downloaded project please restart Mergin Maps.</source>
+        <source>Error creating custom PROJ operation. For newly downloaded project please restart Open Collecte.</source>
         <translation>شبكة إزاحة مسند PROJ المطلوبة مفقودة: %1. النسبة للمشروع الذي تم تنزيله حديثا ، يرجى إعادة تشغيل خرائط Mergin.</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="108"/>
-        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart Mergin Maps.</source>
+        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart Open Collecte.</source>
         <translation>حدث خطأ أثناء إنشاء عملية PROJ مخصصة %1. بالنسبة للمشروع الذي تم تنزيله حديثا ، يرجى إعادة تشغيل خرائط Mergin.</translation>
     </message>
 </context>
@@ -353,7 +353,7 @@ Won&apos;t be added to the project.</source>
     <name>MMAboutPage</name>
     <message>
         <location filename="../qml/settings/MMAboutPage.qml" line="21"/>
-        <source>About Mergin Maps</source>
+        <source>About Open Collecte</source>
         <translation>عن التطبيق</translation>
     </message>
     <message>
@@ -389,7 +389,7 @@ Won&apos;t be added to the project.</source>
     </message>
     <message>
         <location filename="../qml/account/MMAcceptInvitationPage.qml" line="62"/>
-        <source>It is better to work together, join the workspace and explore Mergin Maps!</source>
+        <source>It is better to work together, join the workspace and explore Open Collecte!</source>
         <translation>من الأفضل العمل معا والانضمام إلى مساحة العمل واستكشاف خرائط Mergin!</translation>
     </message>
     <message>
@@ -422,7 +422,7 @@ Won&apos;t be added to the project.</source>
     </message>
     <message>
         <location filename="../qml/account/MMAccountController.qml" line="138"/>
-        <source>I accept the Mergin Maps %1Terms and Conditions%3 and %2Privacy Policy%3</source>
+        <source>I accept the Open Collecte %1Terms and Conditions%3 and %2Privacy Policy%3</source>
         <translation>أوافق على شروط وأحكام برنامج المارجن ٪ 1٪ 3 و٪ 2 سياسة الخصوصية٪ 3</translation>
     </message>
 </context>
@@ -583,8 +583,8 @@ Won&apos;t be added to the project.</source>
     </message>
     <message>
         <location filename="../qml/dialogs/MMCloseAccountDialog.qml" line="40"/>
-        <source>This action will delete your Mergin Maps account. If you are a workspace owner, you need to transfer the ownership to somebody else or close the workspace.</source>
-        <translation>سيؤدي هذا الإجراء إلى حذف حساب Mergin Maps الخاص بك. إذا كنت مالك مساحة عمل، فستحتاج إلى نقل الملكية إلى شخص آخر أو إغلاق مساحة العمل.</translation>
+        <source>This action will delete your Open Collecte account. If you are a workspace owner, you need to transfer the ownership to somebody else or close the workspace.</source>
+        <translation>سيؤدي هذا الإجراء إلى حذف حساب Open Collecte الخاص بك. إذا كنت مالك مساحة عمل، فستحتاج إلى نقل الملكية إلى شخص آخر أو إغلاق مساحة العمل.</translation>
     </message>
     <message>
         <location filename="../qml/dialogs/MMCloseAccountDialog.qml" line="61"/>
@@ -659,7 +659,7 @@ Won&apos;t be added to the project.</source>
     </message>
     <message>
         <location filename="../qml/account/MMCreateWorkspacePage.qml" line="111"/>
-        <source>Tip from Mergin Maps</source>
+        <source>Tip from Open Collecte</source>
         <translation>نصيحة من خرائط Mergin</translation>
     </message>
     <message>
@@ -1422,8 +1422,8 @@ Won&apos;t be added to the project.</source>
     </message>
     <message>
         <location filename="../qml/dialogs/MMMissingAuthDialog.qml" line="21"/>
-        <source>You need to be signed in to your Mergin Maps account in order to synchronise the project.</source>
-        <translation>تحتاج إلى تسجيل الدخول إلى حساب Mergin Maps الخاص بك لمزامنة المشروع.</translation>
+        <source>You need to be signed in to your Open Collecte account in order to synchronise the project.</source>
+        <translation>تحتاج إلى تسجيل الدخول إلى حساب Open Collecte الخاص بك لمزامنة المشروع.</translation>
     </message>
     <message>
         <location filename="../qml/dialogs/MMMissingAuthDialog.qml" line="22"/>
@@ -1519,8 +1519,8 @@ Won&apos;t be added to the project.</source>
     </message>
     <message>
         <location filename="../qml/gps/MMPositionProviderPage.qml" line="147"/>
-        <source>This function is not available on iOS. Your hardware vendor may provide a custom app that connects to the receiver and sets position. Mergin Maps will still think it is the internal GPS of your phone/tablet.</source>
-        <translation>هذه الوظيفة غير متوفرة على نظام iOS. قد يوفر بائع الجهاز الخاص بك تطبيقًا مخصصًا يتصل بجهاز الاستقبال ويحدد الموقع. سيظل تطبيق Mergin Maps يعتقد أنه نظام تحديد المواقع الداخلي لهاتفك/جهازك اللوحي.</translation>
+        <source>This function is not available on iOS. Your hardware vendor may provide a custom app that connects to the receiver and sets position. Open Collecte will still think it is the internal GPS of your phone/tablet.</source>
+        <translation>هذه الوظيفة غير متوفرة على نظام iOS. قد يوفر بائع الجهاز الخاص بك تطبيقًا مخصصًا يتصل بجهاز الاستقبال ويحدد الموقع. سيظل تطبيق Open Collecte يعتقد أنه نظام تحديد المواقع الداخلي لهاتفك/جهازك اللوحي.</translation>
     </message>
     <message>
         <location filename="../qml/gps/MMPositionProviderPage.qml" line="172"/>
@@ -1542,7 +1542,7 @@ Won&apos;t be added to the project.</source>
     </message>
     <message>
         <location filename="../qml/dialogs/MMPositionTrackingDialog.qml" line="25"/>
-        <source>Mergin Maps can track your position on this project.</source>
+        <source>Open Collecte can track your position on this project.</source>
         <translation>يمكن لخرائط Mergin تتبع موقعك في هذا المشروع.</translation>
     </message>
     <message>
@@ -1690,7 +1690,7 @@ Won&apos;t be added to the project.</source>
     </message>
     <message>
         <location filename="../qml/project/MMProjectHomeTab.qml" line="64"/>
-        <source>Click here to visit Mergin Maps dashboard</source>
+        <source>Click here to visit Open Collecte dashboard</source>
         <translation>انقر هنا لزيارة لوحة معلومات خرائط Mergin</translation>
     </message>
     <message>
@@ -1764,7 +1764,7 @@ Won&apos;t be added to the project.</source>
     </message>
     <message>
         <location filename="../qml/project/MMProjectList.qml" line="237"/>
-        <source>Get started with Mergin Maps</source>
+        <source>Get started with Open Collecte</source>
         <translation>ابدأ باستخدام خرائط ميرجن</translation>
     </message>
     <message>
@@ -2393,7 +2393,7 @@ Won&apos;t be added to the project.</source>
     </message>
     <message>
         <location filename="../qml/dialogs/MMWelcomeToNewDesignDialog.qml" line="21"/>
-        <source>We&apos;ve been busy making Mergin Maps even better! This update brings a fresh look and improved navigation, making it faster to find what you need. Take a look around!</source>
+        <source>We&apos;ve been busy making Open Collecte even better! This update brings a fresh look and improved navigation, making it faster to find what you need. Take a look around!</source>
         <translation>لقد كنا مشغولين بجعل خرائط ميرجن أفضل! يجلب هذا التحديث مظهرًا جديدًا وتصفحًا محسّنًا، مما يجعل العثور على ما تحتاج إليه أسرع. ألقِ نظرة سريعة!</translation>
     </message>
     <message>

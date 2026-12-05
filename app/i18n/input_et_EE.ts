@@ -96,8 +96,8 @@
     </message>
     <message>
         <location filename="../androidutils.cpp" line="229"/>
-        <source>Mergin Maps needs a storage permission in order to load pictures from gallery</source>
-        <translation>Mergin Maps vajab salvestamisõigusi et laadida pilte pildikaustast</translation>
+        <source>Open Collecte needs a storage permission in order to load pictures from gallery</source>
+        <translation>Open Collecte vajab salvestamisõigusi et laadida pilte pildikaustast</translation>
     </message>
     <message>
         <location filename="../androidutils.cpp" line="247"/>
@@ -295,18 +295,18 @@ Seda ei lisata projektile.</translation>
     <name>InputProjUtils</name>
     <message>
         <location filename="../inputprojutils.cpp" line="77"/>
-        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>Puudub nõutud PROJ koordinaadistiku teisendus: %1. Äsja allalaetud projekti puhul palun taaskäivita Mergin Maps.</translation>
+        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart Open Collecte.</source>
+        <translation>Puudub nõutud PROJ koordinaadistiku teisendus: %1. Äsja allalaetud projekti puhul palun taaskäivita Open Collecte.</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="98"/>
-        <source>Error creating custom PROJ operation. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>Viga kohaldatud PROJ teisenduse tekitamisel. Äsja allalaetud projekti puhul palun taaskäivita Mergin Maps.</translation>
+        <source>Error creating custom PROJ operation. For newly downloaded project please restart Open Collecte.</source>
+        <translation>Viga kohaldatud PROJ teisenduse tekitamisel. Äsja allalaetud projekti puhul palun taaskäivita Open Collecte.</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="108"/>
-        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>Puudub nõutud PROJ koordinaadistiku teisendused: %1. Äsja allalaetud projekti puhul palun taaskäivita Mergin Maps.</translation>
+        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart Open Collecte.</source>
+        <translation>Puudub nõutud PROJ koordinaadistiku teisendused: %1. Äsja allalaetud projekti puhul palun taaskäivita Open Collecte.</translation>
     </message>
 </context>
 <context>
@@ -3110,8 +3110,8 @@ võimaldab ainult kuni %1 allalaetud projekti.</translation>
     </message>
     <message>
         <location filename="../../core/merginapi.cpp" line="4438"/>
-        <source>You can now close this page and return to Mergin Maps</source>
-        <translation>Võid nüüd sulgeda selle lehe ja minna tagasi Mergin Mapsi</translation>
+        <source>You can now close this page and return to Open Collecte</source>
+        <translation>Võid nüüd sulgeda selle lehe ja minna tagasi Open Collectei</translation>
     </message>
     <message>
         <location filename="../../core/merginapi.cpp" line="4464"/>

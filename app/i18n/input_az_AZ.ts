@@ -67,8 +67,8 @@
     </message>
     <message>
         <location filename="../androidutils.cpp" line="236"/>
-        <source>Mergin Maps needs a storage permission in order to load pictures from gallery</source>
-        <translation>Mergin Maps qalereyadan şəkilləri yükləmək üçün yaddaş icazəsi tələb edir</translation>
+        <source>Open Collecte needs a storage permission in order to load pictures from gallery</source>
+        <translation>Open Collecte qalereyadan şəkilləri yükləmək üçün yaddaş icazəsi tələb edir</translation>
     </message>
     <message>
         <location filename="../androidutils.cpp" line="254"/>
@@ -146,18 +146,18 @@ Layihəyə əlavə edilməyəcək.</translation>
     <name>InputProjUtils</name>
     <message>
         <location filename="../inputprojutils.cpp" line="77"/>
-        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>Tələb olunan PROJ verilənlər bazası keçid şəbəkəsi çatışmır: %1. Yeni endirilmiş layihə üçün Mergin Maps-i yenidən başladın.</translation>
+        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart Open Collecte.</source>
+        <translation>Tələb olunan PROJ verilənlər bazası keçid şəbəkəsi çatışmır: %1. Yeni endirilmiş layihə üçün Open Collecte-i yenidən başladın.</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="98"/>
-        <source>Error creating custom PROJ operation. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>Fərdi PROJ əməliyyatı yaratma erroru. Yeni endirilmiş layihə üçün Mergin Maps-i yenidən başladın.</translation>
+        <source>Error creating custom PROJ operation. For newly downloaded project please restart Open Collecte.</source>
+        <translation>Fərdi PROJ əməliyyatı yaratma erroru. Yeni endirilmiş layihə üçün Open Collecte-i yenidən başladın.</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="108"/>
-        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>Tələb olunan PROJ verilənlər bazası keçid şəbəkələri çatışmır: %1. Yeni endirilmiş layihə üçün Mergin Maps-i yenidən başladın.</translation>
+        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart Open Collecte.</source>
+        <translation>Tələb olunan PROJ verilənlər bazası keçid şəbəkələri çatışmır: %1. Yeni endirilmiş layihə üçün Open Collecte-i yenidən başladın.</translation>
     </message>
 </context>
 <context>
@@ -310,8 +310,8 @@ Layihəyə əlavə edilməyəcək.</translation>
     <name>MMAboutPage</name>
     <message>
         <location filename="../qml/settings/MMAboutPage.qml" line="21"/>
-        <source>About Mergin Maps</source>
-        <translation>Mergin Maps haqqında</translation>
+        <source>About Open Collecte</source>
+        <translation>Open Collecte haqqında</translation>
     </message>
     <message>
         <location filename="../qml/settings/MMAboutPage.qml" line="70"/>
@@ -346,8 +346,8 @@ Layihəyə əlavə edilməyəcək.</translation>
     </message>
     <message>
         <location filename="../qml/account/MMAcceptInvitationPage.qml" line="62"/>
-        <source>It is better to work together, join the workspace and explore Mergin Maps!</source>
-        <translation>Birlikdə işləmək daha yaxşıdır, iş sahəsinə qoşulun və Mergin Maps-i kəşf edin!</translation>
+        <source>It is better to work together, join the workspace and explore Open Collecte!</source>
+        <translation>Birlikdə işləmək daha yaxşıdır, iş sahəsinə qoşulun və Open Collecte-i kəşf edin!</translation>
     </message>
     <message>
         <location filename="../qml/account/MMAcceptInvitationPage.qml" line="95"/>
@@ -379,8 +379,8 @@ Layihəyə əlavə edilməyəcək.</translation>
     </message>
     <message>
         <location filename="../qml/account/MMAccountController.qml" line="150"/>
-        <source>I accept the Mergin Maps %1Terms and Conditions%3 and %2Privacy Policy%3</source>
-        <translation>Mən Mergin Maps %1Qaydalar və Şərtləri%3 və %2Məxfilik Siyasətini%3 qəbul edirəm</translation>
+        <source>I accept the Open Collecte %1Terms and Conditions%3 and %2Privacy Policy%3</source>
+        <translation>Mən Open Collecte %1Qaydalar və Şərtləri%3 və %2Məxfilik Siyasətini%3 qəbul edirəm</translation>
     </message>
 </context>
 <context>
@@ -540,8 +540,8 @@ Layihəyə əlavə edilməyəcək.</translation>
     </message>
     <message>
         <location filename="../qml/dialogs/MMCloseAccountDialog.qml" line="40"/>
-        <source>This action will delete your Mergin Maps account. If you are a workspace owner, you need to transfer the ownership to somebody else or close the workspace.</source>
-        <translation>Bu əməliyyat Mergin Maps hesabınızı siləcək. Əgər iş sahəsinin sahibisinizsə, sahibliyi başqasına ötürməli və ya iş sahəsini bağlamalısınız.</translation>
+        <source>This action will delete your Open Collecte account. If you are a workspace owner, you need to transfer the ownership to somebody else or close the workspace.</source>
+        <translation>Bu əməliyyat Open Collecte hesabınızı siləcək. Əgər iş sahəsinin sahibisinizsə, sahibliyi başqasına ötürməli və ya iş sahəsini bağlamalısınız.</translation>
     </message>
     <message>
         <location filename="../qml/dialogs/MMCloseAccountDialog.qml" line="61"/>
@@ -616,8 +616,8 @@ Layihəyə əlavə edilməyəcək.</translation>
     </message>
     <message>
         <location filename="../qml/account/MMCreateWorkspacePage.qml" line="111"/>
-        <source>Tip from Mergin Maps</source>
-        <translation>Mergin Maps-dən məsləhət</translation>
+        <source>Tip from Open Collecte</source>
+        <translation>Open Collecte-dən məsləhət</translation>
     </message>
     <message>
         <location filename="../qml/account/MMCreateWorkspacePage.qml" line="112"/>
@@ -1374,8 +1374,8 @@ Layihəyə əlavə edilməyəcək.</translation>
     </message>
     <message>
         <location filename="../qml/dialogs/MMMissingAuthDialog.qml" line="21"/>
-        <source>You need to be signed in to your Mergin Maps account in order to synchronize the project.</source>
-        <translation>You need to be signed in to your Mergin Maps account in order to synchronize the project.</translation>
+        <source>You need to be signed in to your Open Collecte account in order to synchronize the project.</source>
+        <translation>You need to be signed in to your Open Collecte account in order to synchronize the project.</translation>
     </message>
     <message>
         <location filename="../qml/dialogs/MMMissingAuthDialog.qml" line="22"/>
@@ -1471,8 +1471,8 @@ Layihəyə əlavə edilməyəcək.</translation>
     </message>
     <message>
         <location filename="../qml/gps/MMPositionProviderPage.qml" line="147"/>
-        <source>This function is not available on iOS. Your hardware vendor may provide a custom app that connects to the receiver and sets position. Mergin Maps will still think it is the internal GPS of your phone/tablet.</source>
-        <translation>This function is not available on iOS. Your hardware vendor may provide a custom app that connects to the receiver and sets position. Mergin Maps will still think it is the internal GPS of your phone/tablet.</translation>
+        <source>This function is not available on iOS. Your hardware vendor may provide a custom app that connects to the receiver and sets position. Open Collecte will still think it is the internal GPS of your phone/tablet.</source>
+        <translation>This function is not available on iOS. Your hardware vendor may provide a custom app that connects to the receiver and sets position. Open Collecte will still think it is the internal GPS of your phone/tablet.</translation>
     </message>
     <message>
         <location filename="../qml/gps/MMPositionProviderPage.qml" line="172"/>
@@ -1494,8 +1494,8 @@ Layihəyə əlavə edilməyəcək.</translation>
     </message>
     <message>
         <location filename="../qml/dialogs/MMPositionTrackingDialog.qml" line="25"/>
-        <source>Mergin Maps can track your position on this project.</source>
-        <translation>Mergin Maps can track your position on this project.</translation>
+        <source>Open Collecte can track your position on this project.</source>
+        <translation>Open Collecte can track your position on this project.</translation>
     </message>
     <message>
         <location filename="../qml/dialogs/MMPositionTrackingDialog.qml" line="25"/>
@@ -1642,8 +1642,8 @@ Layihəyə əlavə edilməyəcək.</translation>
     </message>
     <message>
         <location filename="../qml/project/MMProjectHomeTab.qml" line="64"/>
-        <source>Click here to visit Mergin Maps dashboard</source>
-        <translation>Click here to visit Mergin Maps dashboard</translation>
+        <source>Click here to visit Open Collecte dashboard</source>
+        <translation>Click here to visit Open Collecte dashboard</translation>
     </message>
     <message>
         <location filename="../qml/project/MMProjectHomeTab.qml" line="84"/>
@@ -1716,8 +1716,8 @@ Layihəyə əlavə edilməyəcək.</translation>
     </message>
     <message>
         <location filename="../qml/project/MMProjectList.qml" line="232"/>
-        <source>Get started with Mergin Maps</source>
-        <translation>Get started with Mergin Maps</translation>
+        <source>Get started with Open Collecte</source>
+        <translation>Get started with Open Collecte</translation>
     </message>
     <message>
         <location filename="../qml/project/MMProjectList.qml" line="233"/>
@@ -2335,8 +2335,8 @@ Layihəyə əlavə edilməyəcək.</translation>
     </message>
     <message>
         <location filename="../qml/dialogs/MMWelcomeToNewDesignDialog.qml" line="21"/>
-        <source>We&apos;ve been busy making Mergin Maps even better! This update brings a fresh look and improved navigation, making it faster to find what you need. Take a look around!</source>
-        <translation>We&apos;ve been busy making Mergin Maps even better! This update brings a fresh look and improved navigation, making it faster to find what you need. Take a look around!</translation>
+        <source>We&apos;ve been busy making Open Collecte even better! This update brings a fresh look and improved navigation, making it faster to find what you need. Take a look around!</source>
+        <translation>We&apos;ve been busy making Open Collecte even better! This update brings a fresh look and improved navigation, making it faster to find what you need. Take a look around!</translation>
     </message>
     <message>
         <location filename="../qml/dialogs/MMWelcomeToNewDesignDialog.qml" line="22"/>

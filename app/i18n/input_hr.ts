@@ -96,8 +96,8 @@
     </message>
     <message>
         <location filename="../androidutils.cpp" line="263"/>
-        <source>Mergin Maps needs a storage permission in order to load pictures from gallery</source>
-        <translation>Mergin Maps aplikaciji su poxtrebne dozvole pristupa uređaju za pohranu kako bi se učitale slike iz galerije</translation>
+        <source>Open Collecte needs a storage permission in order to load pictures from gallery</source>
+        <translation>Open Collecte aplikaciji su poxtrebne dozvole pristupa uređaju za pohranu kako bi se učitale slike iz galerije</translation>
     </message>
     <message>
         <location filename="../androidutils.cpp" line="281"/>
@@ -215,18 +215,18 @@ Won&apos;t be added to the project.</source>
     <name>InputProjUtils</name>
     <message>
         <location filename="../inputprojutils.cpp" line="77"/>
-        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>Nedostaju potrebne PROJ grid datoteka: %1. Za upravo preuzete projekte potrebno je ponovno pokrenuti Mergin Maps.</translation>
+        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart Open Collecte.</source>
+        <translation>Nedostaju potrebne PROJ grid datoteka: %1. Za upravo preuzete projekte potrebno je ponovno pokrenuti Open Collecte.</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="98"/>
-        <source>Error creating custom PROJ operation. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>Greška u kreiranju korisničke PROJ operacije. Za upravo preuzete projekte potrebno je ponovno pokrenuti Mergin Maps.</translation>
+        <source>Error creating custom PROJ operation. For newly downloaded project please restart Open Collecte.</source>
+        <translation>Greška u kreiranju korisničke PROJ operacije. Za upravo preuzete projekte potrebno je ponovno pokrenuti Open Collecte.</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="108"/>
-        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>Nedostaju potrebne PROJ grid datoteka: %1. Za upravo preuzete projekte potrebno je ponovno pokrenuti Mergin Maps.</translation>
+        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart Open Collecte.</source>
+        <translation>Nedostaju potrebne PROJ grid datoteka: %1. Za upravo preuzete projekte potrebno je ponovno pokrenuti Open Collecte.</translation>
     </message>
 </context>
 <context>
@@ -585,7 +585,7 @@ Won&apos;t be added to the project.</source>
     <message>
         <location filename="../qml/dialogs/MMCloseAccountDialog.qml" line="40"/>
         <source>This action will delete your account. If you are a workspace owner, you need to transfer the ownership to somebody else or close the workspace.</source>
-        <translation>Ova radnja će izbrisati vaš Mergin Maps račun. Ako ste vlasnik radnog prostora, trebate prenijeti vlasništvo na nekog drugog ili zatvoriti radni prostor.</translation>
+        <translation>Ova radnja će izbrisati vaš Open Collecte račun. Ako ste vlasnik radnog prostora, trebate prenijeti vlasništvo na nekog drugog ili zatvoriti radni prostor.</translation>
     </message>
     <message>
         <location filename="../qml/dialogs/MMCloseAccountDialog.qml" line="61"/>
@@ -1649,7 +1649,7 @@ Won&apos;t be added to the project.</source>
     <message>
         <location filename="../qml/gps/MMPositionProviderPage.qml" line="148"/>
         <source>This function is not available on iOS. Your hardware vendor may provide a custom app that connects to the receiver and sets position. The app will still think it is the internal GPS of your phone/tablet.</source>
-        <translation>Ova funkcionalnost nije moguća na iOS-u. Proizvođač vašeg uređaja vjerojatno izdaje i posebnu aplikaciju za povezivanje na uređaj i određivanje pozicije. Mergin Maps aplikaciji će na takav način uređaj biti vidljiv kao ugrađeni GPS Vašeg pametnog telefona/tableta.</translation>
+        <translation>Ova funkcionalnost nije moguća na iOS-u. Proizvođač vašeg uređaja vjerojatno izdaje i posebnu aplikaciju za povezivanje na uređaj i određivanje pozicije. Open Collecte aplikaciji će na takav način uređaj biti vidljiv kao ugrađeni GPS Vašeg pametnog telefona/tableta.</translation>
     </message>
     <message>
         <location filename="../qml/gps/MMPositionProviderPage.qml" line="173"/>
@@ -1677,7 +1677,7 @@ Won&apos;t be added to the project.</source>
     <message>
         <location filename="../qml/dialogs/MMPositionTrackingDialog.qml" line="25"/>
         <source>The app can track your position on this project.</source>
-        <translation>Mergin Maps može pratiti poziciju u ovom projektu</translation>
+        <translation>Open Collecte može pratiti poziciju u ovom projektu</translation>
     </message>
     <message>
         <location filename="../qml/dialogs/MMPositionTrackingDialog.qml" line="26"/>
@@ -1835,7 +1835,7 @@ Won&apos;t be added to the project.</source>
     <message>
         <location filename="../qml/project/MMProjectHomeTab.qml" line="64"/>
         <source>Click here to access the dashboard</source>
-        <translation>Kliknite ovdje za posjet Mergin Maps radnoj ploči</translation>
+        <translation>Kliknite ovdje za posjet Open Collecte radnoj ploči</translation>
     </message>
     <message>
         <location filename="../qml/project/MMProjectHomeTab.qml" line="84"/>
@@ -2652,7 +2652,7 @@ Won&apos;t be added to the project.</source>
     <message>
         <location filename="../qml/dialogs/MMWelcomeToNewDesignDialog.qml" line="21"/>
         <source>We&apos;ve been busy making the app even better! This update brings a fresh look and improved navigation, making it faster to find what you need. Take a look around!</source>
-        <translation>Bili smo zaokupljeni izradom još bolje Mergin Maps aplikacije! Ovo ažuriranje donosi nov izgled i poboljšanu navigaciju, što omogućuje brže pronalaženje onoga što Vam je potrebno. Istražite novosti!</translation>
+        <translation>Bili smo zaokupljeni izradom još bolje Open Collecte aplikacije! Ovo ažuriranje donosi nov izgled i poboljšanu navigaciju, što omogućuje brže pronalaženje onoga što Vam je potrebno. Istražite novosti!</translation>
     </message>
     <message>
         <location filename="../qml/dialogs/MMWelcomeToNewDesignDialog.qml" line="22"/>
@@ -2855,8 +2855,8 @@ dozvoljava samo %1 preuzetih projekata.</translation>
     </message>
     <message>
         <location filename="../../core/merginapi.cpp" line="4438"/>
-        <source>You can now close this page and return to Mergin Maps</source>
-        <translation>Sada možete zatvoriti ovu stranicu i vratiti se u Mergin Maps</translation>
+        <source>You can now close this page and return to Open Collecte</source>
+        <translation>Sada možete zatvoriti ovu stranicu i vratiti se u Open Collecte</translation>
     </message>
     <message>
         <location filename="../../core/merginapi.cpp" line="4464"/>

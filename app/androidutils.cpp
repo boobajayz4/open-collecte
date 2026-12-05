@@ -226,7 +226,7 @@ bool AndroidUtils::requestStoragePermission()
     }
     else
     {
-      emit notifyInfo( tr( "Mergin Maps needs a storage permission in order to load pictures from gallery" ) );
+      emit notifyInfo( tr( "Open Collecte needs a storage permission in order to load pictures from gallery" ) );
     }
     return false;
   }
@@ -313,7 +313,7 @@ void AndroidUtils::callCamera( const QString &targetPath, const QString &code )
   const QJniObject activity = QJniObject::fromString( QStringLiteral( "uk.co.lutraconsulting.CameraActivity" ) );
   const QJniObject intent = QJniObject( "android/content/Intent", "(Ljava/lang/String;)V", activity.object<jstring>() );
 
-  const QJniObject packageName = QJniObject::fromString( QStringLiteral( "uk.co.lutraconsulting" ) );
+  const QJniObject packageName = QJniObject::fromString( QStringLiteral( "ci.arti.opencollecte" ) );
   const QJniObject className = QJniObject::fromString( QStringLiteral( "uk.co.lutraconsulting.CameraActivity" ) );
 
   intent.callObjectMethod( "setClassName", "(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;", packageName.object<jstring>(), className.object<jstring>() );

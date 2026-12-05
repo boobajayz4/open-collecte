@@ -96,8 +96,8 @@
     </message>
     <message>
         <location filename="../androidutils.cpp" line="255"/>
-        <source>Mergin Maps needs a storage permission in order to load pictures from gallery</source>
-        <translation>Mergin Maps necesita un permiso de almacenamiento para poder cargar imágenes desde la galería</translation>
+        <source>Open Collecte needs a storage permission in order to load pictures from gallery</source>
+        <translation>Open Collecte necesita un permiso de almacenamiento para poder cargar imágenes desde la galería</translation>
     </message>
     <message>
         <location filename="../androidutils.cpp" line="273"/>
@@ -190,18 +190,18 @@ Won&apos;t be added to the project.</source>
     <name>InputProjUtils</name>
     <message>
         <location filename="../inputprojutils.cpp" line="77"/>
-        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>Falta la cuadrícula de desplazamiento de datos PROJ requerida: %1.  Para el proyecto recién descargado, reinicie Mergin Maps.</translation>
+        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart Open Collecte.</source>
+        <translation>Falta la cuadrícula de desplazamiento de datos PROJ requerida: %1.  Para el proyecto recién descargado, reinicie Open Collecte.</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="98"/>
-        <source>Error creating custom PROJ operation. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>Error al crear la operación PROJ personalizada.  Para el proyecto recién descargado, reinicie Mergin Maps.</translation>
+        <source>Error creating custom PROJ operation. For newly downloaded project please restart Open Collecte.</source>
+        <translation>Error al crear la operación PROJ personalizada.  Para el proyecto recién descargado, reinicie Open Collecte.</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="108"/>
-        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>Faltan cuadrículas de desplazamiento de datos PROJ requeridas: %1.  Para el proyecto recién descargado, reinicie Mergin Maps.</translation>
+        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart Open Collecte.</source>
+        <translation>Faltan cuadrículas de desplazamiento de datos PROJ requeridas: %1.  Para el proyecto recién descargado, reinicie Open Collecte.</translation>
     </message>
 </context>
 <context>
@@ -2832,8 +2832,8 @@ solo permite hasta %1 proyectos descargados.</translation>
     </message>
     <message>
         <location filename="../../core/merginapi.cpp" line="4244"/>
-        <source>You can now close this page and return to Mergin Maps</source>
-        <translation>Ahora puedes cerrar esta página y volver a Mergin Maps</translation>
+        <source>You can now close this page and return to Open Collecte</source>
+        <translation>Ahora puedes cerrar esta página y volver a Open Collecte</translation>
     </message>
     <message>
         <location filename="../../core/merginapi.cpp" line="4270"/>

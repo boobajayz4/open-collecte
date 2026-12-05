@@ -96,8 +96,8 @@
     </message>
     <message>
         <location filename="../androidutils.cpp" line="267"/>
-        <source>Mergin Maps needs a storage permission in order to load pictures from gallery</source>
-        <translation>Mergin Mapsはギャラリーから写真を読み込むためにストレージへのアクセス権限が必要です</translation>
+        <source>Open Collecte needs a storage permission in order to load pictures from gallery</source>
+        <translation>Open Collecteはギャラリーから写真を読み込むためにストレージへのアクセス権限が必要です</translation>
     </message>
     <message>
         <location filename="../androidutils.cpp" line="285"/>
@@ -183,18 +183,18 @@ Won&apos;t be added to the project.</source>
     <name>InputProjUtils</name>
     <message>
         <location filename="../inputprojutils.cpp" line="77"/>
-        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>必要なPROJのデータム・グリッド・シフト定義がありません：%1。 新しくダウンロードしたプロジェクトを使うには、Mergin Mapsを再起動してください。</translation>
+        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart Open Collecte.</source>
+        <translation>必要なPROJのデータム・グリッド・シフト定義がありません：%1。 新しくダウンロードしたプロジェクトを使うには、Open Collecteを再起動してください。</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="98"/>
-        <source>Error creating custom PROJ operation. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>PROJの定義のカスタマイズでエラーが発生しました。新しくダウンロードしたプロジェクトを使うには、Mergin Mapsを再起動してください。</translation>
+        <source>Error creating custom PROJ operation. For newly downloaded project please restart Open Collecte.</source>
+        <translation>PROJの定義のカスタマイズでエラーが発生しました。新しくダウンロードしたプロジェクトを使うには、Open Collecteを再起動してください。</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="108"/>
-        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>必要なPROJのデータム・グリッド・シフト定義がありません：%1。 新しくダウンロードしたプロジェクトを使うには、Mergin Mapsを再起動してください。</translation>
+        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart Open Collecte.</source>
+        <translation>必要なPROJのデータム・グリッド・シフト定義がありません：%1。 新しくダウンロードしたプロジェクトを使うには、Open Collecteを再起動してください。</translation>
     </message>
 </context>
 <context>
@@ -1115,7 +1115,7 @@ Won&apos;t be added to the project.</source>
     <message>
         <location filename="../qml/account/MMHowYouFoundUsPage.qml" line="206"/>
         <source>Where did you hear about us?</source>
-        <translation>どこでMergin Mapsについて知りましたか？</translation>
+        <translation>どこでOpen Collecteについて知りましたか？</translation>
     </message>
     <message>
         <location filename="../qml/account/MMHowYouFoundUsPage.qml" line="207"/>
