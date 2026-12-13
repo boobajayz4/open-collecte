@@ -187,7 +187,7 @@ public class MMActivity extends QtActivity
 
     try 
     {
-      Uri fileUri = FileProvider.getUriForFile( this, "ci.arti.opencollecte.fileprovider", file );
+      Uri fileUri = FileProvider.getUriForFile( this, "com.billboardata.app.fileprovider", file );
 
       showFileIntent.setData( fileUri );
 

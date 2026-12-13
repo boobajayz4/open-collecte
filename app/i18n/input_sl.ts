@@ -96,8 +96,8 @@
     </message>
     <message>
         <location filename="../androidutils.cpp" line="267"/>
-        <source>Open Collecte needs a storage permission in order to load pictures from gallery</source>
-        <translation>Open Collecte potrebuje dostop do shrambe za uporabo slik iz galerije</translation>
+        <source>billboardata needs a storage permission in order to load pictures from gallery</source>
+        <translation>billboardata potrebuje dostop do shrambe za uporabo slik iz galerije</translation>
     </message>
     <message>
         <location filename="../androidutils.cpp" line="285"/>
@@ -191,18 +191,18 @@ V projekt ne bo dodano.</translation>
     <name>InputProjUtils</name>
     <message>
         <location filename="../inputprojutils.cpp" line="77"/>
-        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart Open Collecte.</source>
-        <translation>Manjka zahtevan vertikalni zamik za PROJ : %1. Za novo prenešene projekte prosimo ponovno odpri Open Collecte.</translation>
+        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart billboardata.</source>
+        <translation>Manjka zahtevan vertikalni zamik za PROJ : %1. Za novo prenešene projekte prosimo ponovno odpri billboardata.</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="98"/>
-        <source>Error creating custom PROJ operation. For newly downloaded project please restart Open Collecte.</source>
-        <translation>Napaka pri kreiranju posebne PROJ operacije. Za novo prenešene projekte prosimo ponovno odpri Open Collecte.</translation>
+        <source>Error creating custom PROJ operation. For newly downloaded project please restart billboardata.</source>
+        <translation>Napaka pri kreiranju posebne PROJ operacije. Za novo prenešene projekte prosimo ponovno odpri billboardata.</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="108"/>
-        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart Open Collecte.</source>
-        <translation>Manjka zahtevan PROJ vertikalni sistem: %1. Za novo prenešene projekte prosimo ponovno odpri Open Collecte.</translation>
+        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart billboardata.</source>
+        <translation>Manjka zahtevan PROJ vertikalni sistem: %1. Za novo prenešene projekte prosimo ponovno odpri billboardata.</translation>
     </message>
 </context>
 <context>

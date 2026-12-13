@@ -96,8 +96,8 @@
     </message>
     <message>
         <location filename="../androidutils.cpp" line="229"/>
-        <source>Open Collecte needs a storage permission in order to load pictures from gallery</source>
-        <translation>Open Collecte necessita permís d&apos;emmagatzematge per carregar imatges de la galeria</translation>
+        <source>billboardata needs a storage permission in order to load pictures from gallery</source>
+        <translation>billboardata necessita permís d&apos;emmagatzematge per carregar imatges de la galeria</translation>
     </message>
     <message>
         <location filename="../androidutils.cpp" line="247"/>
@@ -295,18 +295,18 @@ No s&apos;afegirà al projecte.</translation>
     <name>InputProjUtils</name>
     <message>
         <location filename="../inputprojutils.cpp" line="77"/>
-        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart Open Collecte.</source>
-        <translation>Falta la quadrícula de canvi de datum PROJ necessària: %1. Per un projecte recentment descarregat, reinicieu Open Collecte.</translation>
+        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart billboardata.</source>
+        <translation>Falta la quadrícula de canvi de datum PROJ necessària: %1. Per un projecte recentment descarregat, reinicieu billboardata.</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="98"/>
-        <source>Error creating custom PROJ operation. For newly downloaded project please restart Open Collecte.</source>
-        <translation>S&apos;ha produït un error en crear una operació PROJ personalitzada. Per un projecte recentment descarregat, reinicieu Open Collecte.</translation>
+        <source>Error creating custom PROJ operation. For newly downloaded project please restart billboardata.</source>
+        <translation>S&apos;ha produït un error en crear una operació PROJ personalitzada. Per un projecte recentment descarregat, reinicieu billboardata.</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="108"/>
-        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart Open Collecte.</source>
-        <translation>Falten les quadrícules de canvi de datum PROJ obligatòries: %1. Per un projecte recentment descarregat, reinicieu Open Collecte.</translation>
+        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart billboardata.</source>
+        <translation>Falten les quadrícules de canvi de datum PROJ obligatòries: %1. Per un projecte recentment descarregat, reinicieu billboardata.</translation>
     </message>
 </context>
 <context>
@@ -3374,8 +3374,8 @@ només permet fins a %1 projectes baixats.</translation>
     </message>
     <message>
         <location filename="../../core/merginapi.cpp" line="4462"/>
-        <source>You can now close this page and return to Open Collecte</source>
-        <translation>Ara podeu tancar aquesta pàgina i tornar a Open Collecte</translation>
+        <source>You can now close this page and return to billboardata</source>
+        <translation>Ara podeu tancar aquesta pàgina i tornar a billboardata</translation>
     </message>
     <message>
         <location filename="../../core/merginapi.cpp" line="4488"/>

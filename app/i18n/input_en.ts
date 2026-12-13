@@ -98,7 +98,7 @@
     </message>
     <message>
         <location filename="../androidutils.cpp" line="229"/>
-        <source>Open Collecte needs a storage permission in order to load pictures from gallery</source>
+        <source>billboardata needs a storage permission in order to load pictures from gallery</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -296,17 +296,17 @@ Won&apos;t be added to the project.</source>
     <name>InputProjUtils</name>
     <message>
         <location filename="../inputprojutils.cpp" line="77"/>
-        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart Open Collecte.</source>
+        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart billboardata.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="98"/>
-        <source>Error creating custom PROJ operation. For newly downloaded project please restart Open Collecte.</source>
+        <source>Error creating custom PROJ operation. For newly downloaded project please restart billboardata.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="108"/>
-        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart Open Collecte.</source>
+        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart billboardata.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -3408,7 +3408,7 @@ only allows up to %1 downloaded projects.</source>
     </message>
     <message>
         <location filename="../../core/merginapi.cpp" line="4462"/>
-        <source>You can now close this page and return to Open Collecte</source>
+        <source>You can now close this page and return to billboardata</source>
         <translation type="unfinished"></translation>
     </message>
     <message>

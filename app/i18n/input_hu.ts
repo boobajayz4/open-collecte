@@ -96,8 +96,8 @@
     </message>
     <message>
         <location filename="../androidutils.cpp" line="229"/>
-        <source>Open Collecte needs a storage permission in order to load pictures from gallery</source>
-        <translation>A Open Collecte alkalmazásnak tárhely engedélyre van szüksége, hogy be tudja tölteni a képeket a galériából</translation>
+        <source>billboardata needs a storage permission in order to load pictures from gallery</source>
+        <translation>A billboardata alkalmazásnak tárhely engedélyre van szüksége, hogy be tudja tölteni a képeket a galériából</translation>
     </message>
     <message>
         <location filename="../androidutils.cpp" line="247"/>
@@ -295,18 +295,18 @@ Nem lesz hozzáadva a projekthez.</translation>
     <name>InputProjUtils</name>
     <message>
         <location filename="../inputprojutils.cpp" line="77"/>
-        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart Open Collecte.</source>
+        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart billboardata.</source>
         <translation>Hiányzik a szükséges PROJ nullaponteltolási rács: %1. Újonnan letöltött projekt esetén, kérjük, indítsa újra az MerginMaps alkalmazást.</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="98"/>
-        <source>Error creating custom PROJ operation. For newly downloaded project please restart Open Collecte.</source>
-        <translation>Hiba az egyéni PROJ művelet létrehozásakor. Újonnan letöltött projekt esetén, kérjük indítsa újra a Open Collecte alkalmazást.</translation>
+        <source>Error creating custom PROJ operation. For newly downloaded project please restart billboardata.</source>
+        <translation>Hiba az egyéni PROJ művelet létrehozásakor. Újonnan letöltött projekt esetén, kérjük indítsa újra a billboardata alkalmazást.</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="108"/>
-        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart Open Collecte.</source>
-        <translation>Hiányzik a szükséges PROJ nullaponteltolási rács: %1. Újonnan letöltött projekt esetén, kérjük, indítsa újra az Open Collecte alkalmazást.</translation>
+        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart billboardata.</source>
+        <translation>Hiányzik a szükséges PROJ nullaponteltolási rács: %1. Újonnan letöltött projekt esetén, kérjük, indítsa újra az billboardata alkalmazást.</translation>
     </message>
 </context>
 <context>
@@ -3311,8 +3311,8 @@ legfeljebb %1 letöltött projektet engedélyez.</translation>
     </message>
     <message>
         <location filename="../../core/merginapi.cpp" line="4438"/>
-        <source>You can now close this page and return to Open Collecte</source>
-        <translation>Most már bezárhatja ezt az oldalt, és visszatérhet a Open Collecte alkalmazáshoz</translation>
+        <source>You can now close this page and return to billboardata</source>
+        <translation>Most már bezárhatja ezt az oldalt, és visszatérhet a billboardata alkalmazáshoz</translation>
     </message>
     <message>
         <location filename="../../core/merginapi.cpp" line="4464"/>

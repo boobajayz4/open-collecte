@@ -98,8 +98,8 @@
     </message>
     <message>
         <location filename="../androidutils.cpp" line="267"/>
-        <source>Open Collecte needs a storage permission in order to load pictures from gallery</source>
-        <translation>Open Collecte cần quyền lưu trữ để tải ảnh từ thư viện</translation>
+        <source>billboardata needs a storage permission in order to load pictures from gallery</source>
+        <translation>billboardata cần quyền lưu trữ để tải ảnh từ thư viện</translation>
     </message>
     <message>
         <location filename="../androidutils.cpp" line="285"/>
@@ -184,18 +184,18 @@ Won&apos;t be added to the project.</source>
     <name>InputProjUtils</name>
     <message>
         <location filename="../inputprojutils.cpp" line="77"/>
-        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart Open Collecte.</source>
-        <translation>Thiếu lưới dịch chuyển dữ liệu PROJ bắt buộc: %1. Đối với dự án mới tải xuống, vui lòng khởi động lại Open Collecte.</translation>
+        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart billboardata.</source>
+        <translation>Thiếu lưới dịch chuyển dữ liệu PROJ bắt buộc: %1. Đối với dự án mới tải xuống, vui lòng khởi động lại billboardata.</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="98"/>
-        <source>Error creating custom PROJ operation. For newly downloaded project please restart Open Collecte.</source>
-        <translation>Lỗi khi tạo hoạt động PROJ tùy chỉnh. Đối với dự án mới tải xuống, vui lòng khởi động lại Open Collecte.</translation>
+        <source>Error creating custom PROJ operation. For newly downloaded project please restart billboardata.</source>
+        <translation>Lỗi khi tạo hoạt động PROJ tùy chỉnh. Đối với dự án mới tải xuống, vui lòng khởi động lại billboardata.</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="108"/>
-        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart Open Collecte.</source>
-        <translation>Thiếu lưới dịch chuyển dữ liệu PROJ bắt buộc: %1. Đối với dự án mới tải xuống, vui lòng khởi động lại Open Collecte.</translation>
+        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart billboardata.</source>
+        <translation>Thiếu lưới dịch chuyển dữ liệu PROJ bắt buộc: %1. Đối với dự án mới tải xuống, vui lòng khởi động lại billboardata.</translation>
     </message>
 </context>
 <context>
@@ -354,8 +354,8 @@ Won&apos;t be added to the project.</source>
     <name>MMAboutPage</name>
     <message>
         <location filename="../qml/settings/MMAboutPage.qml" line="21"/>
-        <source>About Open Collecte</source>
-        <translation>Giới thiệu về Open Collecte</translation>
+        <source>About billboardata</source>
+        <translation>Giới thiệu về billboardata</translation>
     </message>
     <message>
         <location filename="../qml/settings/MMAboutPage.qml" line="70"/>
@@ -390,8 +390,8 @@ Won&apos;t be added to the project.</source>
     </message>
     <message>
         <location filename="../qml/account/MMAcceptInvitationPage.qml" line="62"/>
-        <source>It is better to work together, join the workspace and explore Open Collecte!</source>
-        <translation>Sẽ tốt hơn nếu bạn làm việc cùng nhau, tham gia vào không gian làm việc và khám phá Open Collecte!</translation>
+        <source>It is better to work together, join the workspace and explore billboardata!</source>
+        <translation>Sẽ tốt hơn nếu bạn làm việc cùng nhau, tham gia vào không gian làm việc và khám phá billboardata!</translation>
     </message>
     <message>
         <location filename="../qml/account/MMAcceptInvitationPage.qml" line="95"/>
@@ -423,8 +423,8 @@ Won&apos;t be added to the project.</source>
     </message>
     <message>
         <location filename="../qml/account/MMAccountController.qml" line="138"/>
-        <source>I accept the Open Collecte %1Terms and Conditions%3 and %2Privacy Policy%3</source>
-        <translation>Tôi chấp nhận %1Điều khoản và Điều kiện%3 và %2Chính sách quyền riêng tư%3 của Open Collecte</translation>
+        <source>I accept the billboardata %1Terms and Conditions%3 and %2Privacy Policy%3</source>
+        <translation>Tôi chấp nhận %1Điều khoản và Điều kiện%3 và %2Chính sách quyền riêng tư%3 của billboardata</translation>
     </message>
 </context>
 <context>
@@ -584,8 +584,8 @@ Won&apos;t be added to the project.</source>
     </message>
     <message>
         <location filename="../qml/dialogs/MMCloseAccountDialog.qml" line="40"/>
-        <source>This action will delete your Open Collecte account. If you are a workspace owner, you need to transfer the ownership to somebody else or close the workspace.</source>
-        <translation>Thao tác này sẽ xóa tài khoản Open Collecte của bạn. Nếu bạn là chủ sở hữu không gian làm việc, bạn cần chuyển quyền sở hữu cho người khác hoặc đóng không gian làm việc.</translation>
+        <source>This action will delete your billboardata account. If you are a workspace owner, you need to transfer the ownership to somebody else or close the workspace.</source>
+        <translation>Thao tác này sẽ xóa tài khoản billboardata của bạn. Nếu bạn là chủ sở hữu không gian làm việc, bạn cần chuyển quyền sở hữu cho người khác hoặc đóng không gian làm việc.</translation>
     </message>
     <message>
         <location filename="../qml/dialogs/MMCloseAccountDialog.qml" line="61"/>
@@ -660,8 +660,8 @@ Won&apos;t be added to the project.</source>
     </message>
     <message>
         <location filename="../qml/account/MMCreateWorkspacePage.qml" line="111"/>
-        <source>Tip from Open Collecte</source>
-        <translation>Mẹo từ Open Collecte</translation>
+        <source>Tip from billboardata</source>
+        <translation>Mẹo từ billboardata</translation>
     </message>
     <message>
         <location filename="../qml/account/MMCreateWorkspacePage.qml" line="112"/>
@@ -1427,8 +1427,8 @@ Won&apos;t be added to the project.</source>
     </message>
     <message>
         <location filename="../qml/dialogs/MMMissingAuthDialog.qml" line="21"/>
-        <source>You need to be signed in to your Open Collecte account in order to synchronise the project.</source>
-        <translation>Bạn cần đăng nhập vào tài khoản Open Collecte của mình để đồng bộ hóa dự án.</translation>
+        <source>You need to be signed in to your billboardata account in order to synchronise the project.</source>
+        <translation>Bạn cần đăng nhập vào tài khoản billboardata của mình để đồng bộ hóa dự án.</translation>
     </message>
     <message>
         <location filename="../qml/dialogs/MMMissingAuthDialog.qml" line="22"/>
@@ -1524,8 +1524,8 @@ Won&apos;t be added to the project.</source>
     </message>
     <message>
         <location filename="../qml/gps/MMPositionProviderPage.qml" line="147"/>
-        <source>This function is not available on iOS. Your hardware vendor may provide a custom app that connects to the receiver and sets position. Open Collecte will still think it is the internal GPS of your phone/tablet.</source>
-        <translation>Chức năng này không có sẵn trên iOS. Nhà cung cấp phần cứng của bạn có thể cung cấp một ứng dụng tùy chỉnh kết nối với bộ thu và đặt vị trí. Open Collecte vẫn sẽ cho rằng đó là GPS bên trong điện thoại/máy tính bảng của bạn.</translation>
+        <source>This function is not available on iOS. Your hardware vendor may provide a custom app that connects to the receiver and sets position. billboardata will still think it is the internal GPS of your phone/tablet.</source>
+        <translation>Chức năng này không có sẵn trên iOS. Nhà cung cấp phần cứng của bạn có thể cung cấp một ứng dụng tùy chỉnh kết nối với bộ thu và đặt vị trí. billboardata vẫn sẽ cho rằng đó là GPS bên trong điện thoại/máy tính bảng của bạn.</translation>
     </message>
     <message>
         <location filename="../qml/gps/MMPositionProviderPage.qml" line="172"/>
@@ -1547,8 +1547,8 @@ Won&apos;t be added to the project.</source>
     </message>
     <message>
         <location filename="../qml/dialogs/MMPositionTrackingDialog.qml" line="25"/>
-        <source>Open Collecte can track your position on this project.</source>
-        <translation>Cho phép Open Collecte theo dõi vị trí của bạn.</translation>
+        <source>billboardata can track your position on this project.</source>
+        <translation>Cho phép billboardata theo dõi vị trí của bạn.</translation>
     </message>
     <message>
         <location filename="../qml/dialogs/MMPositionTrackingDialog.qml" line="25"/>
@@ -1695,8 +1695,8 @@ Won&apos;t be added to the project.</source>
     </message>
     <message>
         <location filename="../qml/project/MMProjectHomeTab.qml" line="64"/>
-        <source>Click here to visit Open Collecte dashboard</source>
-        <translation>Nhấp vào đây để truy cập bảng điều khiển Open Collecte</translation>
+        <source>Click here to visit billboardata dashboard</source>
+        <translation>Nhấp vào đây để truy cập bảng điều khiển billboardata</translation>
     </message>
     <message>
         <location filename="../qml/project/MMProjectHomeTab.qml" line="84"/>
@@ -1769,8 +1769,8 @@ Won&apos;t be added to the project.</source>
     </message>
     <message>
         <location filename="../qml/project/MMProjectList.qml" line="237"/>
-        <source>Get started with Open Collecte</source>
-        <translation>Bắt đầu với Open Collecte</translation>
+        <source>Get started with billboardata</source>
+        <translation>Bắt đầu với billboardata</translation>
     </message>
     <message>
         <location filename="../qml/project/MMProjectList.qml" line="238"/>
@@ -2398,8 +2398,8 @@ Won&apos;t be added to the project.</source>
     </message>
     <message>
         <location filename="../qml/dialogs/MMWelcomeToNewDesignDialog.qml" line="21"/>
-        <source>We&apos;ve been busy making Open Collecte even better! This update brings a fresh look and improved navigation, making it faster to find what you need. Take a look around!</source>
-        <translation>Chúng tôi đã cố gắng cải thiện Open Collecte! Bản cập nhật này mang đến giao diện mới và cải thiện khả năng điều hướng, giúp bạn định vị nhanh hơn. Hãy khám phá ngay!</translation>
+        <source>We&apos;ve been busy making billboardata even better! This update brings a fresh look and improved navigation, making it faster to find what you need. Take a look around!</source>
+        <translation>Chúng tôi đã cố gắng cải thiện billboardata! Bản cập nhật này mang đến giao diện mới và cải thiện khả năng điều hướng, giúp bạn định vị nhanh hơn. Hãy khám phá ngay!</translation>
     </message>
     <message>
         <location filename="../qml/dialogs/MMWelcomeToNewDesignDialog.qml" line="22"/>

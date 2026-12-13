@@ -366,15 +366,15 @@ class MMStyle: public QObject
     QFont p6() const {return fontFactory( 12, false );}
     QFont p7() const {return fontFactory( 10, false );}
 
-    static QColor grassColor() {return QColor::fromString( "#73D19C" );}
-    static QColor forestColor() {return QColor::fromString( "#004C45" );}
+    static QColor grassColor() {return QColor::fromString( "#4CC3BD" );}
+    static QColor forestColor() {return QColor::fromString( "#1F2A2E" );}
     static QColor nightColor() {return QColor::fromString( "#12181F" );}
     static QColor polarColor() {return QColor::fromString( "#FFFFFF" );}
     static QColor transparentColor() {return QColor::fromString( "transparent" );}
 
-    static QColor lightGreenColor() {return QColor::fromString( "#EFF5F3" );}
-    static QColor mediumGreenColor() {return QColor::fromString( "#B7CDC4" );}
-    static QColor darkGreenColor() {return QColor::fromString( "#6E9991" );}
+    static QColor lightGreenColor() {return QColor::fromString( "#F4EFE6" );}
+    static QColor mediumGreenColor() {return QColor::fromString( "#D6CEC1" );}
+    static QColor darkGreenColor() {return QColor::fromString( "#6F7B7E" );}
     static QColor greyColor() {return QColor::fromString( "#E2E2E2" );}
     static QColor darkGreyColor() {return QColor::fromString( "#41464C" );}
     static QColor mediumGreyColor() {return QColor::fromString( "#A0A3A5" );}
@@ -389,9 +389,9 @@ class MMStyle: public QObject
     static QColor grapeTransparentColor() {return QColor( 0x5A, 0x27, 0x40, 102 );}
     static QColor deepOceanColor() {return QColor::fromString( "#1C324A" );}
     static QColor purpleColor() {return QColor::fromString( "#CCBDF5" );}
-    static QColor fieldColor() {return QColor::fromString( "#9BD1A9" );}
+    static QColor fieldColor() {return QColor::fromString( "#8FD3CF" );}
 
-    static QColor positiveColor() {return QColor::fromString( "#C0EBCF" );}
+    static QColor positiveColor() {return QColor::fromString( "#BFE6E3" );}
     static QColor warningColor() {return QColor::fromString( "#F7DDAF" );}
     static QColor negativeColor() {return QColor::fromString( "#F0C4BC" );}
     static QColor negativeLightColor() {return QColor::fromString( "#FFF0ED" );}
